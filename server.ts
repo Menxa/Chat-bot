@@ -15,7 +15,7 @@ import {
 } from './server/telegram.ts';
 import type { AiProviderId, ThinkingMode } from './server/types.ts';
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 async function startServer(): Promise<void> {
   const app = express();
