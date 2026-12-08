@@ -1,0 +1,6 @@
+{
+  "name": "TeleRelay",
+  "description": "AI chatbot workspace with instant one-token Telegram bot integration for live two-way messaging and automated replies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
